@@ -17,7 +17,8 @@ export const projects = [
     url: "https://repair-system-1-lupi.onrender.com/",
     domain: "repair-system-1-lupi.onrender.com",
     meta: "Repair shop management system, 2026",
-    short: "Booking, live repair tracking, quotes, and an admin dashboard for a repair shop.",
+    short:
+      "Booking, live repair tracking, quotes, and an admin dashboard for a repair shop.",
     bullets: [
       "4-step online booking wizard with a live time-slot picker, re-checked on the server before saving.",
       "Real-time repair tracking with a status timeline, shop updates, and photo uploads.",
@@ -36,7 +37,8 @@ export const projects = [
     url: "https://pos-system000.onrender.com/",
     domain: "pos-system000.onrender.com",
     meta: "Point of sale system, 2026",
-    short: "A point of sale with a kitchen board, inventory, and shift reports.",
+    short:
+      "A point of sale with a kitchen board, inventory, and shift reports.",
     bullets: [
       "Order customization, cash payment with change, and print or emailed receipts.",
       "Kitchen board, ingredient-level inventory with automatic stock deduction, and shift management.",
@@ -51,10 +53,11 @@ export const projects = [
   {
     id: "swiss",
     name: "Swiss Dental Clinic",
-    url: "https://swiss-clinic.onrender.com/",
+    url: "https://swissdentalclinic.vercel.app/",
     domain: "swiss-clinic.onrender.com",
     meta: "Dental clinic booking system, 2026",
-    short: "A clinic website with services, dentist profiles, and online booking.",
+    short:
+      "A clinic website with services, dentist profiles, and online booking.",
     bullets: [
       "RESTful Flask endpoints for services, appointments, and user interactions.",
       "Responsive React pages for services, dentist profiles, and online booking, connected to the API.",
@@ -72,7 +75,8 @@ export const projects = [
     url: "https://fabioscakeandpastries-myxr.onrender.com/",
     domain: "fabioscakeandpastries-myxr.onrender.com",
     meta: "Responsive restaurant website, 2026",
-    short: "A responsive restaurant website built with reusable React components.",
+    short:
+      "A responsive restaurant website built with reusable React components.",
     bullets: [
       "Reusable React components and page navigation with the useState hook.",
       "Mobile and desktop layout using Flexbox and media queries.",
