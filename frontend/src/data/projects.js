@@ -53,7 +53,7 @@ export const projects = [
   {
     id: "swiss",
     name: "Swiss Dental Clinic",
-    url: "https://swissdentalclinic.vercel.app/",
+    url: "https://www.swissdental-clinic.com/",
     domain: "swiss-clinic.onrender.com",
     meta: "Dental clinic booking system, 2026",
     short:
