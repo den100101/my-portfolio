@@ -1,6 +1,5 @@
 import Header from "./components/Header.jsx";
 import Hero from "./components/Hero.jsx";
-import TechMarquee from "./components/TechMarquee.jsx";
 import Projects from "./components/Projects.jsx";
 import Experience from "./components/Experience.jsx";
 import Certificates from "./components/Certificates.jsx";
@@ -12,17 +11,16 @@ import Footer from "./components/Footer.jsx";
 export default function App() {
   return (
     <>
-      <div className="blob b1" />
-      <div className="blob b2" />
       <Header />
       <main id="top">
         <Hero />
-        <TechMarquee />
         <Projects />
-        <Experience />
-        <Certificates />
-        <Skills />
+        <div className="background-band">
+          <Experience />
+          <Skills />
+        </div>
         <Education />
+        <Certificates />
         <Contact />
       </main>
       <Footer />
