@@ -34,9 +34,6 @@ export default function Header() {
       <div className="wrap header-inner">
         <div className="header-brand">
           <a className="logo" href="#top" aria-label="Back to top">DB<span>.</span></a>
-          <a className="nav-download" href="/Denmark_Badeo_CV.pdf" download="Denmark_Badeo_CV.pdf">
-            Download CV <span aria-hidden="true">↓</span>
-          </a>
         </div>
         <nav aria-label="Main navigation">
           {links.map(([label, href]) => <a key={href} href={href}>{label}</a>)}
@@ -47,6 +44,9 @@ export default function Header() {
           <button className="theme-toggle" onClick={toggle} aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"} title={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}>
             <ThemeIcon theme={theme} />
           </button>
+          <a className="nav-download" href="/Denmark_Badeo_CV.pdf" download="Denmark_Badeo_CV.pdf">
+            Download CV <span aria-hidden="true">↓</span>
+          </a>
         </div>
       </div>
     </header>
