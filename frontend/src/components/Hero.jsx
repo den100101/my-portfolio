@@ -6,26 +6,27 @@ export default function Hero() {
   const role = useTypewriter(profile.roles);
 
   return (
-    <div className="wrap hero">
-      <div>
-        <p className="hi">Hi, I’m</p>
-        <h1>{profile.name}</h1>
-        <p className="role">
-          <span>{role}</span>
-          <span className="caret" />
-        </p>
-        <p className="lead">
-          I build full-stack web apps with React, Flask, and MySQL, and I automate browsers with
-          Python, Selenium, and Playwright.
-        </p>
-        <div className="btns">
-          <a className="btn p" href="#hire">Hire me</a>
-          <a className="btn" href="#projects">View my work</a>
+    <section className="intro-section" aria-labelledby="intro-title">
+      <div className="wrap intro-layout">
+        <div className="intro-copy">
+          <p className="eyebrow"><span className="eyebrow-rule" /> Developer · Philippines</p>
+          <h1 id="intro-title">Building useful things for <em>real businesses.</em></h1>
+          <p className="intro-role">{role}<span className="caret" /></p>
+          <p className="lead">I’m {profile.name}. I build web applications, business systems, and browser automation tools with React, Python, and Flask.</p>
+          <div className="intro-links">
+            <a className="text-link" href="#projects">Explore selected work <span aria-hidden="true">↘</span></a>
+            <a className="text-link muted-link" href="#hire">Get in touch <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <figure className="portrait">
+          <img src={photo} alt={`Portrait of ${profile.name}`} />
+          <figcaption><span>01 / ABOUT</span><span>{profile.name}</span></figcaption>
+        </figure>
+        <div className="intro-note">
+          <span className="note-number">01</span>
+          <p>From the first screen to the database behind it, I like building tools that solve everyday problems.</p>
         </div>
       </div>
-      <div className="pic">
-        <img src={photo} alt={`Photo of ${profile.name}`} />
-      </div>
-    </div>
+    </section>
   );
 }
