@@ -214,3 +214,7 @@ footer { padding: 22px 0; background: var(--ink); color: var(--paper); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+.project-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; }
+.project-source-link { color: var(--muted); }
+.project-source-link:hover { color: var(--accent); }
