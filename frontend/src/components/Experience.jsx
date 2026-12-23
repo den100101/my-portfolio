@@ -1,20 +1,21 @@
-import Reveal from "./Reveal.jsx";
-
 export default function Experience() {
   return (
-    <section id="experience">
-      <div className="wrap">
-        <Reveal as="h2" className="t">Experience</Reveal>
-        <Reveal as="p" className="sub">Where I’ve worked.</Reveal>
-        <Reveal className="tl">
+    <section id="experience" className="experience-section">
+      <div className="wrap experience-layout">
+        <div>
+          <p className="eyebrow"><span className="eyebrow-rule" /> 03 / Experience</p>
+          <h2 className="t">Learning by<br /><em>building.</em></h2>
+        </div>
+        <div className="experience-detail">
+          <p className="date-label">Professional experience</p>
           <h3>Python Developer Intern</h3>
-          <p className="meta">Elgada BPO Solutions, 3 months</p>
+          <p className="experience-company">Elgada BPO Solutions <span>·</span> 3 months</p>
           <ul>
-            <li>Wrote browser automation scripts in Python with Selenium and Playwright.</li>
-            <li>Worked in a team, testing and reviewing code to keep quality high.</li>
-            <li>Used Linux basics in the daily development environment.</li>
+            <li>Wrote browser automation scripts in Python using Selenium and Playwright.</li>
+            <li>Worked with a team to test, debug, and review code.</li>
+            <li>Used Linux in the development environment.</li>
           </ul>
-        </Reveal>
+        </div>
       </div>
     </section>
   );
