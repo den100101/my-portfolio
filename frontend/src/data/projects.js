@@ -12,80 +12,94 @@ import fabio3 from "../assets/projects/fabio-3.jpg";
 
 export const projects = [
   {
+    id: "swiss",
+    name: "Swiss Dental Clinic",
+    url: "https://www.swissdental-clinic.com/",
+    domain: "swissdental-clinic.com",
+    meta: "Clinic management & appointment system · 2026",
+    short: "A website and appointment management system built for a dental clinic in Parañaque.",
+    bullets: [
+      "Patient-facing pages for clinic information, services, articles, and appointment booking.",
+      "Admin tools for managing appointments, patient records, balances, and clinic activity.",
+      "Flask API with SQLAlchemy, email notifications, and a MySQL database."
+    ],
+    chips: ["React", "Vite", "Flask", "SQLAlchemy", "MySQL"],
+    shots: [
+      { src: swiss1, alt: "Swiss Dental Clinic home page" },
+      { src: swiss2, alt: "Swiss Dental Clinic appointment form" },
+      { src: swiss3, alt: "Swiss Dental Clinic services page" }
+    ]
+  },
+  {
     id: "tapalla",
     name: "Tapalla’s Electronic Repair",
     url: "https://repair-system-1-lupi.onrender.com/",
     domain: "repair-system-1-lupi.onrender.com",
-    meta: "Repair shop management system, 2026",
-    short:
-      "Booking, live repair tracking, quotes, and an admin dashboard for a repair shop.",
+    meta: "Repair shop management system · 2026",
+    short: "A repair shop system for customer bookings, repair updates, quotations, and shop operations.",
     bullets: [
-      "4-step online booking wizard with a live time-slot picker, re-checked on the server before saving.",
-      "Real-time repair tracking with a status timeline, shop updates, and photo uploads.",
-      "Quotation approval system and admin tools for services, spare parts, and CSV reports.",
+      "Four-step booking flow with time-slot availability checked again by the server.",
+      "Repair tracking with a status timeline, shop updates, and photo uploads.",
+      "Quotation approval and admin tools for services, spare parts, and CSV reports."
     ],
-    chips: ["React (Vite)", "Flask", "MySQL", "JWT"],
+    chips: ["React", "Flask", "MySQL", "JWT"],
     shots: [
-      { src: tapalla1, alt: "Tapalla’s home page" },
-      { src: tapalla2, alt: "Tapalla’s 4-step booking wizard" },
-      { src: tapalla3, alt: "Tapalla’s why-choose-us page" },
-    ],
+      { src: tapalla1, alt: "Tapalla Electronic Repair home page" },
+      { src: tapalla2, alt: "Tapalla booking wizard" },
+      { src: tapalla3, alt: "Tapalla why-choose-us page" }
+    ]
   },
   {
     id: "joma",
     name: "JoMa’s Arroz Frito POS",
     url: "https://pos-system000.onrender.com/",
     domain: "pos-system000.onrender.com",
-    meta: "Point of sale system, 2026",
-    short:
-      "A point of sale with a kitchen board, inventory, and shift reports.",
+    meta: "Point of sale system · 2026",
+    short: "A point of sale for restaurant orders, kitchen workflow, inventory, and shift reporting.",
     bullets: [
-      "Order customization, cash payment with change, and print or emailed receipts.",
+      "Order customization, cash payment with change, and printed or emailed receipts.",
       "Kitchen board, ingredient-level inventory with automatic stock deduction, and shift management.",
-      "Live sales ticker and Today, 7-day, and 30-day reports.",
+      "Sales ticker and daily, 7-day, and 30-day reports."
     ],
     chips: ["React", "Flask", "SQLAlchemy", "MySQL"],
     shots: [
-      { src: joma1, alt: "JoMa’s POS ordering screen" },
-      { src: joma2, alt: "JoMa’s POS order receipt" },
-    ],
-  },
-  {
-    id: "swiss",
-    name: "Swiss Dental Clinic",
-    url: "https://www.swissdental-clinic.com/",
-    domain: "swiss-clinic.onrender.com",
-    meta: "Dental clinic booking system, 2026",
-    short:
-      "A clinic website with services, dentist profiles, and online booking.",
-    bullets: [
-      "RESTful Flask endpoints for services, appointments, and user interactions.",
-      "Responsive React pages for services, dentist profiles, and online booking, connected to the API.",
-    ],
-    chips: ["React.js", "Flask", "REST API"],
-    shots: [
-      { src: swiss1, alt: "Swiss Dental Clinic home page" },
-      { src: swiss2, alt: "Swiss Dental Clinic appointment form" },
-      { src: swiss3, alt: "Swiss Dental Clinic services page" },
-    ],
+      { src: joma1, alt: "JoMa POS ordering screen" },
+      { src: joma2, alt: "JoMa POS receipt screen" }
+    ]
   },
   {
     id: "fabio",
-    name: "Fabio’s Website",
+    name: "Fabio’s Cake and Pastries",
     url: "https://fabioscakeandpastries-myxr.onrender.com/",
     domain: "fabioscakeandpastries-myxr.onrender.com",
-    meta: "Responsive restaurant website, 2026",
-    short:
-      "A responsive restaurant website built with reusable React components.",
+    meta: "Business website · 2026",
+    short: "A responsive website presenting a local cake and pastry business.",
     bullets: [
-      "Reusable React components and page navigation with the useState hook.",
-      "Mobile and desktop layout using Flexbox and media queries.",
+      "Reusable React components and page navigation.",
+      "Responsive layouts for desktop and mobile using CSS and Flexbox."
     ],
-    chips: ["React.js", "CSS", "Render"],
+    chips: ["React", "JavaScript", "CSS"],
     shots: [
       { src: fabio1, alt: "Fabio’s home page" },
       { src: fabio2, alt: "Fabio’s products page" },
-      { src: fabio3, alt: "Fabio’s story page" },
-    ],
+      { src: fabio3, alt: "Fabio’s story page" }
+    ]
   },
+  {
+    id: "outreach-studio",
+    name: "Outreach Studio",
+    url: "https://github.com/den100101/email-generation",
+    domain: "github.com/den100101/email-generation",
+    linkLabel: "View source on GitHub",
+    previewAction: "View source",
+    meta: "Personal outreach tool · 2026",
+    short: "A browser-based email generator that turns business lead details into tailored outreach messages.",
+    bullets: [
+      "Generates subject lines and email copy based on the selected business type.",
+      "Formats portfolio and LinkedIn links for copying into Gmail.",
+      "Keeps a recent-business history in the browser without requiring an AI service or API key."
+    ],
+    chips: ["React", "Vite", "JavaScript", "CSS", "localStorage"],
+    shots: []
+  }
 ];
