@@ -88,16 +88,18 @@ export const projects = [
   {
     id: "outreach-studio",
     name: "Outreach Studio",
-    url: "https://github.com/den100101/email-generation",
-    domain: "github.com/den100101/email-generation",
-    linkLabel: "View source on GitHub",
-    previewAction: "View source",
+    url: "https://email-generation-xi.vercel.app/",
+    domain: "email-generation-xi.vercel.app",
+    sourceUrl: "https://github.com/den100101/email-generation",
+    linkLabel: "Open live application",
+    sourceLabel: "View source on GitHub",
+    previewAction: "Open Outreach Studio",
     meta: "Personal outreach tool · 2026",
-    short: "A browser-based email generator that turns business lead details into tailored outreach messages.",
+    short: "A personal outreach workspace for turning business lead details into tailored, ready-to-send email drafts.",
     bullets: [
       "Generates subject lines and email copy based on the selected business type.",
       "Formats portfolio and LinkedIn links for copying into Gmail.",
-      "Keeps a recent-business history in the browser without requiring an AI service or API key."
+      "Stores up to 50 recent businesses in browser history, with controls to reopen or remove saved entries."
     ],
     chips: ["React", "Vite", "JavaScript", "CSS", "localStorage"],
     shots: []
