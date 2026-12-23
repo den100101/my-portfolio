@@ -39,7 +39,7 @@ header { position: sticky; top: 0; z-index: 30; background: var(--paper); border
 .logo span { color: var(--accent); }
 nav { display: flex; align-items: center; gap: clamp(16px, 2.5vw, 34px); }
 nav a, .social-link, .theme-toggle { color: var(--muted); font-size: 13px; font-weight: 600; text-decoration: none; }
-nav a { padding: 8px 0; border-bottom: 1px solid transparent; }
+nav a { padding: 8px 0; border-bottom: 1px solid transparent; }\n.nav-download { display: inline-flex; align-items: center; gap: 10px; padding: 9px 13px; border: 1px solid var(--ink); color: var(--ink); font-size: 12px; font-weight: 700; text-decoration: none; white-space: nowrap; transition: background .2s ease, color .2s ease, border-color .2s ease; }\n.nav-download span { color: var(--accent); font-size: 16px; line-height: 1; }\n.nav-download:hover { background: var(--ink); color: var(--paper); border-color: var(--ink); }
 nav a:hover { color: var(--accent); border-color: var(--accent); }
 .tools { display: flex; align-items: center; gap: 15px; }
 .social-link { display: grid; place-items: center; width: 22px; height: 24px; }
@@ -167,9 +167,9 @@ footer { padding: 22px 0; background: var(--ink); color: var(--paper); }
 .rv { opacity: 1; transform: none; }
 @media (max-width: 850px) {
   .wrap { width: min(100% - 40px, 680px); }
-  .header-inner { flex-wrap: wrap; gap: 10px 18px; padding-block: 12px; }
+  .header-inner { flex-wrap: wrap; gap: 10px 18px; padding-block: 12px; }\n  .tools { gap: 11px; }
   nav { order: 3; width: 100%; justify-content: space-between; gap: 12px; overflow-x: auto; }
-  nav a { font-size: 12px; white-space: nowrap; }
+  nav a { font-size: 12px; white-space: nowrap; }\n  .nav-download { font-size: 11px; padding: 8px 10px; }
   .intro-section { padding: 48px 0 60px; }
   .intro-layout { grid-template-columns: minmax(0, 1fr) 230px; gap: 30px; }
   h1 { font-size: clamp(44px, 8vw, 66px); }
@@ -188,7 +188,7 @@ footer { padding: 22px 0; background: var(--ink); color: var(--paper); }
   .logo { font-size: 25px; }
   .tools { margin-left: auto; }
   nav { padding-top: 5px; padding-bottom: 3px; }
-  nav a { font-size: 11px; }
+  nav a { font-size: 11px; }\n  .nav-download { padding: 7px 9px; font-size: 10px; }\n  .tools { gap: 9px; }\n  .social-link { display: none; }\n  .theme-toggle { width: 33px; height: 33px; }
   .intro-layout { grid-template-columns: 1fr; gap: 24px; }
   .intro-copy { padding: 0; }
   .intro-section { padding-top: 38px; }
