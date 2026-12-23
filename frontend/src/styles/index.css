@@ -49,9 +49,9 @@ nav a:hover { color: var(--accent); border-color: var(--accent); }
 .social-link { display: grid; place-items: center; width: 22px; height: 24px; }
 .social-link svg { width: 18px; height: 18px; fill: currentColor; }
 .social-link:hover { color: var(--accent); }
-.theme-toggle { display: grid; place-items: center; width: 38px; height: 38px; border: 1px solid var(--line); background: transparent; padding: 8px; cursor: pointer; color: var(--muted); }
+.theme-toggle { display: grid; place-items: center; width: 38px; height: 38px; border: 0; background: transparent; padding: 8px; cursor: pointer; color: var(--muted); }
 .theme-toggle svg { display: block; width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-.theme-toggle:hover { border-color: var(--accent); color: var(--accent); }
+.theme-toggle:hover { color: var(--accent); }
 
 .intro-section { padding: 74px 0 86px; }
 .intro-layout { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(260px, .7fr); column-gap: 9%; align-items: center; }
@@ -199,7 +199,7 @@ footer { padding: 22px 0; background: var(--ink); color: var(--paper); }
   nav a { font-size: 11px; }
   .nav-download { padding: 7px 9px; font-size: 10px; }
   .tools { gap: 9px; }
-  .social-link { display: none; }
+  .social-link { display: grid; }
   .theme-toggle { width: 33px; height: 33px; }
   .intro-layout { grid-template-columns: 1fr; gap: 24px; }
   .intro-copy { padding: 0; }
