@@ -24,7 +24,7 @@ export default function ProjectCard({ project, order }) {
         <p className="project-summary">{project.short}</p>
         <ul className="project-points">{project.bullets.map((item) => <li key={item}>{item}</li>)}</ul>
         <ul className="project-tech">{project.chips.map((chip) => <li key={chip}>{chip}</li>)}</ul>
-        <a className="text-link project-link" href={project.url} target="_blank" rel="noopener noreferrer">{linkLabel} <span aria-hidden="true">↗</span></a>
+        <div className="project-actions"><a className="text-link project-link" href={project.url} target="_blank" rel="noopener noreferrer">{linkLabel} <span aria-hidden="true">↗</span></a>{project.sourceUrl && <a className="text-link project-source-link" href={project.sourceUrl} target="_blank" rel="noopener noreferrer">{project.sourceLabel || "View source"} <span aria-hidden="true">↗</span></a>}</div>
       </div>
     </article>
   );
