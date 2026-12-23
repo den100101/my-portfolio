@@ -1,54 +1,31 @@
 import { useSlideshow } from "../hooks/useSlideshow.js";
-import Reveal from "./Reveal.jsx";
 
 export default function ProjectCard({ project, order }) {
-  const { index, pause, resume } = useSlideshow(project.shots.length, 1500, order * 300);
+  const hasShots = project.shots?.length > 0;
+  const { index, pause, resume } = useSlideshow(Math.max(project.shots?.length || 0, 1), 2200, order * 250);
+  const linkLabel = project.linkLabel || "Open live project";
+  const actionLabel = project.previewAction || "Visit project";
 
   return (
-    <Reveal as="article" className="card" delay={(order % 2) * 70}>
-      <a
-        className="pv"
-        href={project.url}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label={`Open the live demo of ${project.name}`}
-        onMouseEnter={pause}
-        onMouseLeave={resume}
-        onFocus={pause}
-        onBlur={resume}
-      >
-        <span className="bar">
-          <i /><i /><i />
-          <em>{project.domain}</em>
-        </span>
-        <span className="shots">
-          {project.shots.map((shot, n) => (
-            <img key={shot.src} src={shot.src} alt={shot.alt} className={n === index ? "on" : ""} />
-          ))}
-          <small>Open live demo</small>
-        </span>
+    <article className={`project-entry project-entry-${order + 1}`}>
+      <a className={`project-visual${hasShots ? "" : " project-visual-empty"}`} href={project.url} target="_blank" rel="noopener noreferrer" aria-label={`${linkLabel}: ${project.name}`} onMouseEnter={pause} onMouseLeave={resume} onFocus={pause} onBlur={resume}>
+        {hasShots ? (
+          <div className="project-screens">
+            {project.shots.map((shot, n) => <img key={shot.src} src={shot.src} alt={shot.alt} className={n === index ? "active" : ""} loading="lazy" />)}
+          </div>
+        ) : (
+          <div className="source-placeholder"><span className="placeholder-kicker">BROWSER TOOL / SOURCE CODE</span><strong>{project.name}</strong><span>Project preview image not provided</span></div>
+        )}
+        <span className="visual-action">{actionLabel} ↗</span>
       </a>
-      <h3>{project.name}</h3>
-      <p className="meta">{project.meta}</p>
-      <p className="sum">{project.short}</p>
-      <p className="hint">Hover for details</p>
-      <div className="more">
-        <div>
-          <ul>
-            {project.bullets.map((b) => (
-              <li key={b}>{b}</li>
-            ))}
-          </ul>
-        </div>
+      <div className="project-details">
+        <div className="project-index">{String(order + 1).padStart(2, "0")} <span> / </span>{project.meta}</div>
+        <h3>{project.name}</h3>
+        <p className="project-summary">{project.short}</p>
+        <ul className="project-points">{project.bullets.map((item) => <li key={item}>{item}</li>)}</ul>
+        <ul className="project-tech">{project.chips.map((chip) => <li key={chip}>{chip}</li>)}</ul>
+        <a className="text-link project-link" href={project.url} target="_blank" rel="noopener noreferrer">{linkLabel} <span aria-hidden="true">↗</span></a>
       </div>
-      <ul className="chips">
-        {project.chips.map((c) => (
-          <li key={c}>{c}</li>
-        ))}
-      </ul>
-      <a className="link" href={project.url} target="_blank" rel="noopener noreferrer">
-        Open the live demo
-      </a>
-    </Reveal>
+    </article>
   );
 }
